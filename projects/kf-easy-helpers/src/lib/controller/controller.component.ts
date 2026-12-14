@@ -1,6 +1,6 @@
 import { MatTableDataSource } from "@angular/material/table";
 import { Component } from "@angular/core";
-import { HelperService } from "../services/helper.service";
+import { HelperService } from "kf-easy-helpers/core";
 import { BehaviorSubject } from "rxjs";
 
 @Component({
@@ -61,9 +61,10 @@ export class ControllerComponent {
     return await alert.present();
   }
 
-  delete(element?: any) {}
+  // Hooks for subclasses to override; the parameter is part of the public signature.
+  delete(_element?: any) {}
 
-  update(element?: any) {}
+  update(_element?: any) {}
 
   updateDataTable(data: any) {
     this.dataSource.data = data;

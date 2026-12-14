@@ -12,7 +12,7 @@ import moment from "moment";
 import { debounceTime, distinctUntilChanged } from "rxjs/operators";
 
 import { showUp } from "../app-animation";
-import { HelperService } from "../services/helper.service";
+import { HelperService } from "kf-easy-helpers/core";
 
 @Component({
   selector: "kf-filter",
@@ -114,7 +114,8 @@ export class FilterComponent implements OnInit {
     return data;
   }
 
-  public emitEvent(emitsRoute = true): void {
+  // _emitsRoute is unused but kept so existing calls like emitEvent(false) still compile.
+  public emitEvent(_emitsRoute = true): void {
     let form = { ...this.form.value };
 
     form = this.format(form);

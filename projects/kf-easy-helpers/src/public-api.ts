@@ -6,16 +6,11 @@ export * from "./lib/kf-easy-helpers.module";
 
 export * from "./lib/controller/controller.component";
 
-export * from "./lib/services/helper.service";
-export * from "./lib/services/model-rest.service";
-export * from "./lib/services/request.service";
+// Services and configuration live in the "kf-easy-helpers/core" entry point.
+// Re-exported here so existing imports from "kf-easy-helpers" keep working.
+export * from "kf-easy-helpers/core";
 
-export * from "./lib/kf-acl/kf-acl.service";
-export * from "./lib/kf-acl/kf-acl-guard.service";
 export * from "./lib/kf-acl/kf-acl.component";
-
-export * from "./lib/kf-env-config";
-export * from "./lib/kf-env-type";
 
 export * from "./lib/filter/filter.component";
 

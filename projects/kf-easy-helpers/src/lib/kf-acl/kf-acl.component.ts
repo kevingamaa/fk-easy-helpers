@@ -1,5 +1,5 @@
 import { Component, OnInit, Input } from "@angular/core";
-import { KfAclService } from "./kf-acl.service";
+import { KfAclService } from "kf-easy-helpers/core";
 
 @Component({
   selector: "kf-acl-can",
