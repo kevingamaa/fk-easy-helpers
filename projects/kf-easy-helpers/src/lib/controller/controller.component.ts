@@ -61,9 +61,10 @@ export class ControllerComponent {
     return await alert.present();
   }
 
-  delete(element?: any) {}
+  // Hooks for subclasses to override; the parameter is part of the public signature.
+  delete(_element?: any) {}
 
-  update(element?: any) {}
+  update(_element?: any) {}
 
   updateDataTable(data: any) {
     this.dataSource.data = data;
