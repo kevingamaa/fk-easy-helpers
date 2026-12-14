@@ -3,13 +3,11 @@ import { KfEasyHelpersComponent } from "./kf-easy-helpers.component";
 import { StatusComponent } from "./status/status.component";
 import { CommonModule } from "@angular/common";
 import { FilterComponent } from "./filter/filter.component";
-import { HelperService } from "./services/helper.service";
 import { ControllerComponent } from "./controller/controller.component";
 import { FormsModule, ReactiveFormsModule } from "@angular/forms";
-import { KF_ENV } from "./kf-env-config";
 import { LoadingComponent } from "./loading/loading.component";
 import { MaterialModule } from "./material/material.module";
-import { KfEnvType } from "./kf-env-type";
+import { HelperService, KF_ENV, KfEnvType } from "kf-easy-helpers/core";
 import { KfAclComponent } from "./kf-acl/kf-acl.component";
 
 const exports = [

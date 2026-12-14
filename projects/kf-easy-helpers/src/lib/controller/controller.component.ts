@@ -1,6 +1,6 @@
 import { MatTableDataSource } from "@angular/material/table";
 import { Component } from "@angular/core";
-import { HelperService } from "../services/helper.service";
+import { HelperService } from "kf-easy-helpers/core";
 import { BehaviorSubject } from "rxjs";
 
 @Component({

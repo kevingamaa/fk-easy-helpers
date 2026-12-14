@@ -1,5 +1,5 @@
 import { Component, OnInit, Input } from "@angular/core";
-import { HelperService } from "../services/helper.service";
+import { HelperService } from "kf-easy-helpers/core";
 
 @Component({
   selector: "kf-loading",

@@ -12,7 +12,7 @@ import moment from "moment";
 import { debounceTime, distinctUntilChanged } from "rxjs/operators";
 
 import { showUp } from "../app-animation";
-import { HelperService } from "../services/helper.service";
+import { HelperService } from "kf-easy-helpers/core";
 
 @Component({
   selector: "kf-filter",
